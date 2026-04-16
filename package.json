@@ -1,0 +1,38 @@
+{
+  "name": "git-storyboard",
+  "version": "1.0.0",
+  "description": "Generate visual diagrams of your Git history — branches, merges, and commits as interactive HTML or Mermaid",
+  "type": "module",
+  "bin": {
+    "git-storyboard": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "prepublishOnly": "npm run build"
+  },
+  "files": [
+    "dist/",
+    "README.md"
+  ],
+  "keywords": [
+    "git",
+    "diagram",
+    "visualization",
+    "mermaid",
+    "html",
+    "cli",
+    "graph",
+    "branches",
+    "commits",
+    "history"
+  ],
+  "author": "mariotavarez",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0"
+  }
+}

@@ -1,0 +1,207 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420">
+  <defs>
+    <style>
+      @keyframes blink { 0%,100%{opacity:1} 50%{opacity:0} }
+      .cursor { animation: blink 1s step-end infinite; }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="420" fill="#0d1117" rx="10"/>
+
+  <!-- Left panel: Terminal -->
+  <rect x="10" y="10" width="360" height="400" fill="#161b22" rx="8" stroke="#30363d" stroke-width="1"/>
+
+  <!-- Terminal title bar -->
+  <rect x="10" y="10" width="360" height="36" fill="#21262d" rx="8"/>
+  <rect x="10" y="34" width="360" height="12" fill="#21262d"/>
+  <circle cx="32" cy="28" r="5.5" fill="#f85149" opacity="0.9"/>
+  <circle cx="50" cy="28" r="5.5" fill="#e3b341" opacity="0.9"/>
+  <circle cx="68" cy="28" r="5.5" fill="#3fb950" opacity="0.9"/>
+  <text x="190" y="32" text-anchor="middle" fill="#8b949e" font-family="'SF Mono', monospace" font-size="12">terminal</text>
+
+  <!-- Terminal prompt line -->
+  <text x="24" y="72" fill="#3fb950" font-family="'SF Mono', 'Fira Code', monospace" font-size="13">
+    <tspan opacity="0">$</tspan>
+    <animate attributeName="opacity" values="0;0;1;1;1;1;1;1;1;1;1" keyTimes="0;0.05;0.1;0.3;0.5;0.7;0.9;1" dur="10s" repeatCount="indefinite"/>
+  </text>
+
+  <!-- $ symbol - appears at 0.5s -->
+  <text x="24" y="72" fill="#3fb950" font-family="'SF Mono', 'Fira Code', monospace" font-size="13">
+    <tspan>$</tspan>
+    <animate attributeName="opacity" values="0;0;1;1;1;1" keyTimes="0;0.05;0.08;0.5;0.9;1" dur="10s" repeatCount="indefinite"/>
+  </text>
+
+  <!-- Command text appears character by character -->
+  <text x="36" y="72" fill="#c9d1d9" font-family="'SF Mono', 'Fira Code', monospace" font-size="13">
+    <tspan>npx git-storyboard --open</tspan>
+    <animate attributeName="opacity" values="0;0;0;1;1;1;1" keyTimes="0;0.05;0.08;0.25;0.5;0.9;1" dur="10s" repeatCount="indefinite"/>
+  </text>
+
+  <!-- Processing line 1 -->
+  <text x="24" y="94" fill="#8b949e" font-family="'SF Mono', 'Fira Code', monospace" font-size="12">
+    <tspan>  git-storyboard</tspan>
+    <animate attributeName="opacity" values="0;0;0;0;1;1;1;1" keyTimes="0;0.1;0.25;0.28;0.32;0.5;0.9;1" dur="10s" repeatCount="indefinite"/>
+  </text>
+
+  <text x="24" y="114" fill="#8b949e" font-family="'SF Mono', 'Fira Code', monospace" font-size="12">
+    <tspan>  Reading git history...</tspan>
+    <animate attributeName="opacity" values="0;0;0;0;1;1;1;1" keyTimes="0;0.1;0.32;0.35;0.38;0.5;0.9;1" dur="10s" repeatCount="indefinite"/>
+  </text>
+
+  <text x="24" y="134" fill="#8b949e" font-family="'SF Mono', 'Fira Code', monospace" font-size="12">
+    <tspan>  Parsing commit graph...</tspan>
+    <animate attributeName="opacity" values="0;0;0;0;0;1;1;1" keyTimes="0;0.1;0.35;0.38;0.41;0.44;0.9;1" dur="10s" repeatCount="indefinite"/>
+  </text>
+
+  <text x="24" y="154" fill="#8b949e" font-family="'SF Mono', 'Fira Code', monospace" font-size="12">
+    <tspan>  Found 24 commits, 3 branches</tspan>
+    <animate attributeName="opacity" values="0;0;0;0;0;1;1;1" keyTimes="0;0.1;0.41;0.44;0.47;0.50;0.9;1" dur="10s" repeatCount="indefinite"/>
+  </text>
+
+  <text x="24" y="174" fill="#8b949e" font-family="'SF Mono', 'Fira Code', monospace" font-size="12">
+    <tspan>  Building layout...</tspan>
+    <animate attributeName="opacity" values="0;0;0;0;0;0;1;1" keyTimes="0;0.1;0.44;0.47;0.50;0.53;0.56;1" dur="10s" repeatCount="indefinite"/>
+  </text>
+
+  <!-- Success line -->
+  <text x="24" y="200" fill="#3fb950" font-family="'SF Mono', 'Fira Code', monospace" font-size="12" font-weight="bold">
+    <tspan>  Generated: git-storyboard.html</tspan>
+    <animate attributeName="opacity" values="0;0;0;0;0;0;1;1" keyTimes="0;0.1;0.5;0.53;0.56;0.59;0.63;1" dur="10s" repeatCount="indefinite"/>
+  </text>
+
+  <text x="24" y="220" fill="#3fb950" font-family="'SF Mono', 'Fira Code', monospace" font-size="12" font-weight="bold">
+    <tspan>  Opened in browser.</tspan>
+    <animate attributeName="opacity" values="0;0;0;0;0;0;0;1;1" keyTimes="0;0.1;0.5;0.53;0.59;0.62;0.65;0.68;1" dur="10s" repeatCount="indefinite"/>
+  </text>
+
+  <!-- Blinking cursor -->
+  <text x="24" y="248" fill="#3fb950" font-family="'SF Mono', 'Fira Code', monospace" font-size="13">
+    <tspan>$</tspan>
+    <animate attributeName="opacity" values="0;0;0;0;0;0;0;1;1" keyTimes="0;0.1;0.5;0.59;0.62;0.65;0.68;0.70;1" dur="10s" repeatCount="indefinite"/>
+  </text>
+  <rect x="36" y="235" width="8" height="14" fill="#3fb950">
+    <animate attributeName="opacity" values="0;0;0;0;0;0;0;1;0;1;0;1" keyTimes="0;0.1;0.5;0.59;0.65;0.68;0.70;0.72;0.76;0.80;0.84;1" dur="10s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Right panel: Diagram preview -->
+  <rect x="390" y="10" width="400" height="400" fill="#161b22" rx="8" stroke="#30363d" stroke-width="1"/>
+
+  <!-- Diagram title bar -->
+  <rect x="390" y="10" width="400" height="36" fill="#21262d" rx="8"/>
+  <rect x="390" y="34" width="400" height="12" fill="#21262d"/>
+  <text x="590" y="32" text-anchor="middle" fill="#8b949e" font-family="-apple-system, sans-serif" font-size="12">git-storyboard.html</text>
+  <!-- favicon dot -->
+  <circle cx="407" cy="28" r="4" fill="#58a6ff" opacity="0.8"/>
+
+  <!-- Diagram content (fades in after terminal completes) -->
+  <g>
+    <animate attributeName="opacity" values="0;0;0;0;0;0;0;1;1" keyTimes="0;0.1;0.5;0.59;0.62;0.65;0.68;0.72;1" dur="10s" repeatCount="indefinite"/>
+
+    <!-- Lane backgrounds -->
+    <!-- main lane -->
+    <rect x="398" y="88" width="384" height="54" fill="#58a6ff" fill-opacity="0.05" rx="2"/>
+    <!-- feat lane -->
+    <rect x="398" y="148" width="384" height="54" fill="#3fb950" fill-opacity="0.05" rx="2"/>
+    <!-- fix lane -->
+    <rect x="398" y="208" width="384" height="54" fill="#f85149" fill-opacity="0.05" rx="2"/>
+
+    <!-- Lane labels -->
+    <text x="406" y="119" fill="#58a6ff" font-family="'SF Mono', monospace" font-size="11" font-weight="600">main</text>
+    <text x="406" y="179" fill="#3fb950" font-family="'SF Mono', monospace" font-size="11" font-weight="600">feat/login</text>
+    <text x="406" y="239" fill="#f85149" font-family="'SF Mono', monospace" font-size="11" font-weight="600">fix/bug</text>
+
+    <!-- Guide lines -->
+    <line x1="460" y1="115" x2="770" y2="115" stroke="#58a6ff" stroke-width="1" stroke-dasharray="4 6" opacity="0.2"/>
+    <line x1="460" y1="175" x2="770" y2="175" stroke="#3fb950" stroke-width="1" stroke-dasharray="4 6" opacity="0.2"/>
+    <line x1="460" y1="235" x2="770" y2="235" stroke="#f85149" stroke-width="1" stroke-dasharray="4 6" opacity="0.2"/>
+
+    <!-- Commit edges - main lane horizontal -->
+    <line x1="480" y1="115" x2="575" y2="115" stroke="#58a6ff" stroke-width="2" opacity="0.7"/>
+    <line x1="655" y1="115" x2="750" y2="115" stroke="#58a6ff" stroke-width="2" opacity="0.7"/>
+
+    <!-- Feat branch vertical from main -->
+    <path d="M 575 115 C 605 115, 605 175, 635 175" fill="none" stroke="#3fb950" stroke-width="2" opacity="0.6"/>
+    <!-- Feat horizontal -->
+    <line x1="635" y1="175" x2="655" y2="175" stroke="#3fb950" stroke-width="2" opacity="0.7"/>
+
+    <!-- Fix branch from main -->
+    <path d="M 575 115 C 590 115, 590 235, 615 235" fill="none" stroke="#f85149" stroke-width="2" opacity="0.6"/>
+    <!-- Fix horizontal -->
+    <line x1="615" y1="235" x2="635" y2="235" stroke="#f85149" stroke-width="2" opacity="0.7"/>
+
+    <!-- Merge feat back to main -->
+    <path d="M 655 175 C 655 145, 655 130, 655 115" fill="none" stroke="#3fb950" stroke-width="2" opacity="0.5"/>
+
+    <!-- Merge fix back to main (via merge commit at 655,115) -->
+    <path d="M 635 235 C 645 235, 650 200, 655 115" fill="none" stroke="#f85149" stroke-width="2" opacity="0.4"/>
+
+    <!-- main commit 1 -->
+    <circle cx="480" cy="115" r="9" fill="black" opacity="0.3"/>
+    <circle cx="480" cy="115" r="9" fill="#58a6ff" stroke="#58a6ff" stroke-width="2"/>
+    <circle cx="480" cy="115" r="3" fill="#0d1117"/>
+
+    <!-- main commit 2 (at branch point) -->
+    <circle cx="575" cy="115" r="9" fill="black" opacity="0.3"/>
+    <circle cx="575" cy="115" r="9" fill="#58a6ff" stroke="#58a6ff" stroke-width="2"/>
+    <circle cx="575" cy="115" r="3" fill="#0d1117"/>
+
+    <!-- merge commit on main -->
+    <circle cx="655" cy="115" r="11" fill="black" opacity="0.3"/>
+    <circle cx="655" cy="115" r="11" fill="#58a6ff" stroke="#58a6ff" stroke-width="2"/>
+    <circle cx="655" cy="115" r="4" fill="#3fb950" opacity="0.8"/>
+    <!-- glow for merge -->
+    <circle cx="655" cy="115" r="14" fill="none" stroke="#58a6ff" stroke-width="1.5" opacity="0.35"/>
+
+    <!-- final commit on main -->
+    <circle cx="750" cy="115" r="9" fill="black" opacity="0.3"/>
+    <circle cx="750" cy="115" r="9" fill="#58a6ff" stroke="#58a6ff" stroke-width="2"/>
+    <circle cx="750" cy="115" r="3" fill="#0d1117"/>
+
+    <!-- v1.0 tag on final commit -->
+    <rect x="736" y="92" width="28" height="15" fill="#e3b341" opacity="0.9" rx="3"/>
+    <text x="750" y="103" text-anchor="middle" fill="#0d1117" font-family="'SF Mono', monospace" font-size="9" font-weight="700">v1.0</text>
+
+    <!-- feat commit 1 -->
+    <circle cx="635" cy="175" r="9" fill="black" opacity="0.3"/>
+    <circle cx="635" cy="175" r="9" fill="#3fb950" stroke="#3fb950" stroke-width="2"/>
+    <circle cx="635" cy="175" r="3" fill="#0d1117"/>
+
+    <!-- fix commit 1 -->
+    <circle cx="615" cy="235" r="9" fill="black" opacity="0.3"/>
+    <circle cx="615" cy="235" r="9" fill="#f85149" stroke="#f85149" stroke-width="2"/>
+    <circle cx="615" cy="235" r="3" fill="#0d1117"/>
+
+    <!-- fix commit 2 -->
+    <circle cx="635" cy="235" r="9" fill="black" opacity="0.3"/>
+    <circle cx="635" cy="235" r="9" fill="#f85149" stroke="#f85149" stroke-width="2"/>
+    <circle cx="635" cy="235" r="3" fill="#0d1117"/>
+  </g>
+
+  <!-- Legend at bottom of diagram -->
+  <g>
+    <animate attributeName="opacity" values="0;0;0;0;0;0;0;1;1" keyTimes="0;0.1;0.5;0.59;0.62;0.65;0.68;0.72;1" dur="10s" repeatCount="indefinite"/>
+    <rect x="398" y="290" width="384" height="50" fill="#0d1117" fill-opacity="0.5"/>
+    <line x1="398" y1="290" x2="782" y2="290" stroke="#30363d" stroke-width="1"/>
+
+    <circle cx="422" cy="315" r="6" fill="#58a6ff"/>
+    <text x="432" y="319" fill="#8b949e" font-family="'SF Mono', monospace" font-size="11">main</text>
+
+    <circle cx="482" cy="315" r="6" fill="#3fb950"/>
+    <text x="492" y="319" fill="#8b949e" font-family="'SF Mono', monospace" font-size="11">feat/login</text>
+
+    <circle cx="562" cy="315" r="6" fill="#f85149"/>
+    <text x="572" y="319" fill="#8b949e" font-family="'SF Mono', monospace" font-size="11">fix/bug</text>
+
+    <rect x="640" y="309" width="28" height="12" fill="#e3b341" opacity="0.85" rx="2"/>
+    <text x="654" y="319" text-anchor="middle" fill="#0d1117" font-family="'SF Mono', monospace" font-size="9" font-weight="700">tag</text>
+    <text x="672" y="319" fill="#8b949e" font-family="'SF Mono', monospace" font-size="11"> release</text>
+  </g>
+
+  <!-- Divider line between panels -->
+  <line x1="380" y1="20" x2="380" y2="400" stroke="#30363d" stroke-width="1" opacity="0.5"/>
+
+  <!-- Bottom label -->
+  <text x="400" y="412" fill="#3fb950" font-family="'SF Mono', 'Fira Code', monospace" font-size="11" opacity="0.8">npx git-storyboard</text>
+  <text x="590" y="412" fill="#8b949e" font-family="-apple-system, sans-serif" font-size="11">github.com/mariotavarez/git-storyboard</text>
+</svg>
